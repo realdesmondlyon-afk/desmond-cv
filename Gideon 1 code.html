@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Naija x USA Fashion — Unique Smart Clean (Example)</title>
+  <meta name="description" content="A Nigerian fashion store featuring Nigeria-inspired styles and American-made clothes." />
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --green:#007A3D;  /* Nigeria green */
+      --dark:#0f1724;
+      --muted:#6b7280;
+      --accent:#1f78ff; /* small blue accent */
+      --card-radius:12px;
+      --max-width:1200px;
+      --shadow: 0 6px 24px rgba(12,18,32,0.08);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      margin:0;
+      color:var(--dark);
+      background:linear-gradient(180deg,#fff 0%, #f7fafc 100%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    .container{max-width:var(--max-width);margin:0 auto;padding:28px;}
+    /* header */
+    header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 0;}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--dark)}
+    .logo{
+      width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--green),#00a859);
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:700;box-shadow:var(--shadow);
+      font-size:18px;
+    }
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    nav a.cta{background:var(--green);padding:10px 14px;border-radius:10px;color:#fff;margin-left:14px}
+    /* hero */
+    .hero{
+      display:grid;grid-template-columns:1fr;gap:22px;align-items:center;margin-top:18px;
+      background:linear-gradient(90deg, rgba(0,122,61,0.04), rgba(31,120,255,0.02));
+      padding:26px;border-radius:14px;box-shadow:var(--shadow);
+    }
+    .hero-grid{display:flex;flex-direction:column;gap:12px}
+    .hero h1{font-size:28px;margin:0;line-height:1.05}
+    .hero p{color:var(--muted);margin:0 0 6px 0}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:10px 16px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+    .btn.primary{background:var(--green);color:#fff}
+    .btn.secondary{background:transparent;border:2px solid var(--green);color:var(--green)}
+    .hero-media{display:flex;gap:14px;align-items:center;justify-content:center}
+    .hero-media img{max-width:220px;border-radius:12px;box-shadow:var(--shadow);display:block}
+    /* badges */
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#e6f6ec;color:var(--green);font-weight:700;font-size:13px}
+    /* gallery / products */
+    .section{margin-top:28px}
+    .section h2{margin:0 0 12px 0}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .card{background:#fff;border-radius:var(--card-radius);padding:14px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center}
+    .card img{width:120px;height:120px;object-fit:cover;border-radius:10px}
+    .card-body{flex:1}
+    .product-title{font-weight:700;margin:0 0 6px 0}
+    .price{color:var(--green);font-weight:800}
+    .tag{display:inline-block;padding:6px 8px;border-radius:8px;background:#f0f7ff;color:var(--accent);font-weight:700;font-size:12px;margin-top:8px}
+    /* footer */
+    footer{margin-top:34px;padding:18px 10px;color:var(--muted);font-size:14px;text-align:center}
+    /* responsive */
+    @media(min-width:760px){
+      .hero{grid-template-columns:1fr 420px}
+      .grid{grid-template-columns:repeat(3,1fr)}
+      nav a{margin-left:22px}
+    }
+    @media(min-width:1100px){
+      .container{padding:34px}
+      .hero h1{font-size:36px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo">NS</div>
+        <div>
+          <div style="font-weight:800">Naija x USA Fashion</div>
+          <div style="font-size:12px;color:var(--muted)">Authentic Nigerian styles & American-made clothes</div>
+        </div>
+      </a>
+
+      <nav>
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+        <a class="cta" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero: Nigeria meets American fashion">
+      <div class="hero-grid">
+        <span class="badge">Proudly Nigerian</span>
+        <h1>Where Nigerian roots meet American craftsmanship</h1>
+        <p>Curated looks inspired by Nigeria — expertly crafted in the USA. Shop ready-to-wear, custom pieces, and limited drops.</p>
+
+        <div class="cta-row">
+          <button class="btn primary" onclick="scrollToSection('#collections')">Shop Collection</button>
+          <button class="btn secondary" onclick="scrollToSection('#about')">Learn More</button>
+        </div>
+
+        <div style="margin-top:8px;color:var(--muted);font-size:14px;">Free shipping for orders above ₦50,000 • Secure payments • 30-day returns</div>
+      </div>
+
+      <div class="hero-media" aria-hidden="false">
+        <!-- Replace these placeholders with real images -->
+        <div style="text-align:center">
+          <img src="images/nigeria-placeholder.jpg" alt="Map of Nigeria with traditional pattern" />
+          <div style="font-size:12px;margin-top:8px;color:var(--muted)">Nigeria — inspiration</div>
+        </div>
+        <div style="text-align:center">
+          <img src="images/american_clothes-placeholder.jpg" alt="American made clothing sample" />
+          <div style="font-size:12px;margin-top:8px;color:var(--muted)">Made in USA — quality</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLECTIONS / PRODUCTS -->
+    <section id="collections" class="section" aria-labelledby="collections-title">
+      <h2 id="collections-title">Featured — American-made pieces</h2>
+      <p style="margin:6px 0 14px 0;color:var(--muted)">All items shown are crafted in the USA from premium materials. Local Nigerian-inspired designs included.</p>
+
+      <div class="grid" role="list">
+        <!-- Item 1 -->
+        <article class="card" role="listitem" aria-label="Product: Classic Ankara Bomber">
+          <img src="images/product1.jpg" alt="Classic Ankara Bomber Jacket" />
+          <div class="card-body">
+            <div class="product-title">Classic Ankara Bomber</div>
+            <div class="muted" style="color:var(--muted);font-size:13px">Limited edition blend: Ankara fabric + denim</div>
+            <div style="margin-top:8px">
+              <span class="price">₦35,000</span>
+              <span class="tag" style="margin-left:10px">Made in USA</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="card" role="listitem" aria-label="Product: Lagos Tee">
+          <img src="images/product2.jpg" alt="Lagos skyline printed tee" />
+          <div class="card-body">
+            <div class="product-title">Lagos Skyline Tee</div>
+            <div class="muted" style="color:var(--muted);font-size:13px">Soft organic cotton, urban print</div>
+            <div style="margin-top:8px">
+              <span class="price">₦12,500</span>
+              <span class="tag">Made in USA</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 3 -->
+        <article class="card" role="listitem" aria-label="Product: Abuja Wrap Dress">
+          <img src="images/product3.jpg" alt="Abuja wrap dress with modern cut" />
+          <div class="card-body">
+            <div class="product-title">Abuja Wrap Dress</div>
+            <div style="color:var(--muted);font-size:13px">Comfortable fit — day to evening</div>
+            <div style="margin-top:8px">
+              <span class="price">₦48,000</span>
+              <span class="tag">Made in USA</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 4 -->
+        <article class="card" role="listitem" aria-label="Product: Heritage Cap">
+          <img src="images/product4.jpg" alt="Cap with Hausa-inspired pattern" />
+          <div class="card-body">
+            <div class="product-title">Heritage Cap</div>
+            <div style="color:var(--muted);font-size:13px">Embroidered Hausa pattern, adjustable</div>
+            <div style="margin-top:8px">
+              <span class="price">₦6,500</span>
+              <span class="tag">Made in USA</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 5 -->
+        <article class="card" role="listitem" aria-label="Product: Heritage Shirt">
+          <img src="images/product5.jpg" alt="Traditional print shirt" />
+          <div class="card-body">
+            <div class="product-title">Heritage Shirt</div>
+            <div style="color:var(--muted);font-size:13px">Smart casual — patterned sleeve detail</div>
+            <div style="margin-top:8px">
+              <span class="price">₦22,000</span>
+              <span class="tag">Made in USA</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 6 -->
+        <article class="card" role="listitem" aria-label="Product: Streetwear Hoodie">
+          <img src="images/product6.jpg" alt="Streetwear hoodie with Naija patch" />
+          <div class="card-body">
+            <div class="product-title">Streetwear Hoodie</div>
+            <div style="color:var(--muted);font-size:13px">Fleece-lined, premium print</div>
+            <div style="margin-top:8px">
+              <span class="price">₦28,000</span>
+              <span class="tag">Made in USA</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <h2 id="about-title">About our brand</h2>
+      <p style="color:var(--muted)">We design with Nigerian culture at heart and work with US-based manufacturers to deliver consistent quality. Every product lists origin and material on its page.</p>
+
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:12px">
+        <div style="background:#fff;padding:12px;border-radius:10px;box-shadow:var(--shadow);flex:1;min-width:240px">
+          <strong>Ethical sourcing</strong>
+          <div style="color:var(--muted);font-size:13px">We partner with factories that follow fair labor practices.</div>
+        </div>
+        <div style="background:#fff;padding:12px;border-radius:10px;box-shadow:var(--shadow);flex:1;min-width:240px">
+          <strong>Local inspiration</strong>
+          <div style="color:var(--muted);font-size:13px">Designs are inspired by Nigerian prints, patterns and cities.</div>
+        </div>
+        <div style="background:#fff;padding:12px;border-radius:10px;box-shadow:var(--shadow);flex:1;min-width:240px">
+          <strong>Worldwide shipping</strong>
+          <div style="color:var(--muted);font-size:13px">Ships from the USA. Customs/fees may apply for international orders.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact & Orders</h2>
+      <p style="color:var(--muted)">Questions about an item, bulk orders, or wholesale? Use the form below.</p>
+
+      <form onsubmit="event.preventDefault(); alert('Thanks — form submission simulated. Replace with real backend.');" style="display:grid;gap:10px;max-width:640px;margin-top:12px">
+        <input required name="name" placeholder="Full name" style="padding:10px;border-radius:8px;border:1px solid #e6e9ef" />
+        <input required name="email" type="email" placeholder="Email address" style="padding:10px;border-radius:8px;border:1px solid #e6e9ef" />
+        <textarea required name="message" placeholder="Tell us what you're looking for (sizes, quantity, shipping country)" rows="4" style="padding:10px;border-radius:8px;border:1px solid #e6e9ef"></textarea>
+        <div style="display:flex;gap:10px">
+          <button class="btn primary" type="submit">Send message</button>
+          <button class="btn" type="reset">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Naija x USA Fashion — Made with love for Nigeria. • Terms • Privacy
+    </footer>
+  </div>
+
+  <script>
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function scrollToSection(sel){
+      const el = document.querySelector(sel);
+      if(!el) return;
+      el.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+
+    // Accessibility: keyboard trap fix for buttons (optional enhancement)
+    document.querySelectorAll('button').forEach(b=>{
+      b.addEventListener('keydown', e=>{
+        if(e.key === ' ' || e.key === 'Spacebar') e.preventDefault();
+      });
+    });
+  </script>
+</body>
+</html>
